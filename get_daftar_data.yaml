@@ -23,7 +23,7 @@ collection:
         
     parameters:
       - name: key
-        value: AIzaSyBqkAAAngJdZwI-7KV97t9YmfQPJgWmZ-E
+        value: your-key
         description: ""
         disabled: true
     headers:
