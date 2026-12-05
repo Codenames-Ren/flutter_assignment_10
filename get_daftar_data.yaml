@@ -23,7 +23,7 @@ collection:
         
     parameters:
       - name: key
-        value: your-key
+        value: AIzaSyBqkAAAngJdZwI-7KV97t9YmfQPJgWmZ-E
         description: ""
         disabled: true
     headers:
@@ -31,7 +31,7 @@ collection:
         value: application/json
     authentication:
       type: bearer
-      token: your-token
+      token: ya29.a0AehfTOmyyK6_kxpDRQTOfTLJXTOY9Oevs-qsGrK_Op5EfEiV9PRNKgwrmsRi7SpQVNJ04y_UL29KyZAaY2ulNV6dFmefoSO8iPZ382ZypOPxb0YGHESMf2iLx2hEP01sOxfllboCZ85cu20S0wGAWw574MW_ZBdL05pO35FNV-H4Qe9EeQjwFczbzPDAU7auo7pgsCAaCgYKAT8SARcSFQHGX2MibA2ZDdlPJ-QD_YYC_xnQVw0206
     settings:
       renderRequestBody: true
       encodeUrl: true
